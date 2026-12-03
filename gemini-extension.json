@@ -1,0 +1,23 @@
+{
+  "name": "lician",
+  "version": "1.2.0",
+  "description": "SEC-verified US company data for Gemini CLI: financial statements, verified EPS, earnings calendar, earnings-call transcripts and takeaways, FINRA short data, insider and 13F holdings, Lician Quant grades. Every result carries a source and an as_of timestamp.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "lician": {
+      "httpUrl": "https://lician.com/mcp",
+      "headers": {
+        "X-API-Key": "${LICIAN_API_KEY}"
+      },
+      "timeout": 30000
+    }
+  },
+  "settings": [
+    {
+      "name": "Lician API key",
+      "description": "Your Lician API key (starts with lc_). Create one at https://lician.com/developers/signup.",
+      "envVar": "LICIAN_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
